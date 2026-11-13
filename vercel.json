@@ -1,0 +1,982 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.gutter-maintenance.company"
+        }
+      ],
+      "destination": "https://gutter-maintenance.company/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/aluminum-gutter-installation",
+      "destination": "/seamless-gutter-installation",
+      "permanent": true
+    },
+    {
+      "source": "/aluminum-gutter-installation.html",
+      "destination": "/seamless-gutter-installation",
+      "permanent": true
+    },
+    {
+      "source": "/custom-gutter-fabrication",
+      "destination": "/seamless-gutter-installation",
+      "permanent": true
+    },
+    {
+      "source": "/custom-gutter-fabrication.html",
+      "destination": "/seamless-gutter-installation",
+      "permanent": true
+    },
+    {
+      "source": "/downspout-cleaning",
+      "destination": "/gutter-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/downspout-cleaning.html",
+      "destination": "/gutter-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/downspout-installation",
+      "destination": "/downspout-repair",
+      "permanent": true
+    },
+    {
+      "source": "/downspout-installation.html",
+      "destination": "/downspout-repair",
+      "permanent": true
+    },
+    {
+      "source": "/fascia-board-installation",
+      "destination": "/fascia-board-repair",
+      "permanent": true
+    },
+    {
+      "source": "/fascia-board-installation.html",
+      "destination": "/fascia-board-repair",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-inspection",
+      "destination": "/gutter-repair",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-inspection.html",
+      "destination": "/gutter-repair",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation",
+      "destination": "/seamless-gutter-installation",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation.html",
+      "destination": "/seamless-gutter-installation",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-andersonville",
+      "destination": "/gutter-installation-edgewater",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-andersonville.html",
+      "destination": "/gutter-installation-edgewater",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-bronzeville",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-bronzeville.html",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-bucktown",
+      "destination": "/gutter-installation-logan-square",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-bucktown.html",
+      "destination": "/gutter-installation-logan-square",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-chinatown",
+      "destination": "/gutter-installation-armour-square",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-chinatown.html",
+      "destination": "/gutter-installation-armour-square",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-fulton-market",
+      "destination": "/gutter-installation-near-west-side",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-fulton-market.html",
+      "destination": "/gutter-installation-near-west-side",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-gold-coast",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-gold-coast.html",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-goose-island",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-goose-island.html",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-lakeview",
+      "destination": "/gutter-installation-lake-view",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-lakeview.html",
+      "destination": "/gutter-installation-lake-view",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-little-italy",
+      "destination": "/gutter-installation-near-west-side",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-little-italy.html",
+      "destination": "/gutter-installation-near-west-side",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-near-north-side",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-near-north-side.html",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-old-town",
+      "destination": "/gutter-installation-lincoln-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-old-town.html",
+      "destination": "/gutter-installation-lincoln-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-pilsen",
+      "destination": "/gutter-installation-lower-west-side",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-pilsen.html",
+      "destination": "/gutter-installation-lower-west-side",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-ravenswood",
+      "destination": "/gutter-installation-lincoln-square",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-ravenswood.html",
+      "destination": "/gutter-installation-lincoln-square",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-river-north",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-river-north.html",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-roscoe-village",
+      "destination": "/gutter-installation-north-center",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-roscoe-village.html",
+      "destination": "/gutter-installation-north-center",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-south-loop",
+      "destination": "/gutter-installation-near-south-side",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-south-loop.html",
+      "destination": "/gutter-installation-near-south-side",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-streeterville",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-streeterville.html",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-the-loop",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-the-loop.html",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-ukrainian-village",
+      "destination": "/gutter-installation-west-town",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-ukrainian-village.html",
+      "destination": "/gutter-installation-west-town",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-west-loop",
+      "destination": "/gutter-installation-near-west-side",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-west-loop.html",
+      "destination": "/gutter-installation-near-west-side",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-wicker-park",
+      "destination": "/gutter-installation-west-town",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-wicker-park.html",
+      "destination": "/gutter-installation-west-town",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-leaf-protection",
+      "destination": "/gutter-guard-installation",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-leaf-protection.html",
+      "destination": "/gutter-guard-installation",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-leak-repair",
+      "destination": "/gutter-repair",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-leak-repair.html",
+      "destination": "/gutter-repair",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-maintenance",
+      "destination": "/gutter-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-maintenance.html",
+      "destination": "/gutter-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-pitch-adjustment",
+      "destination": "/gutter-repair",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-pitch-adjustment.html",
+      "destination": "/gutter-repair",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-realignment",
+      "destination": "/gutter-repair",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-realignment.html",
+      "destination": "/gutter-repair",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-replacement",
+      "destination": "/seamless-gutter-installation",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-replacement.html",
+      "destination": "/seamless-gutter-installation",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-tune-ups",
+      "destination": "/gutter-repair",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-tune-ups.html",
+      "destination": "/gutter-repair",
+      "permanent": true
+    },
+    {
+      "source": "/half-round-gutter-installation",
+      "destination": "/copper-gutter-installation",
+      "permanent": true
+    },
+    {
+      "source": "/half-round-gutter-installation.html",
+      "destination": "/copper-gutter-installation",
+      "permanent": true
+    },
+    {
+      "source": "/k-style-gutter-installation",
+      "destination": "/seamless-gutter-installation",
+      "permanent": true
+    },
+    {
+      "source": "/k-style-gutter-installation.html",
+      "destination": "/seamless-gutter-installation",
+      "permanent": true
+    },
+    {
+      "source": "/rainwater-harvesting-system-installation",
+      "destination": "/downspout-repair",
+      "permanent": true
+    },
+    {
+      "source": "/rainwater-harvesting-system-installation.html",
+      "destination": "/downspout-repair",
+      "permanent": true
+    },
+    {
+      "source": "/snow-guard-installation",
+      "destination": "/heat-tape-installation-for-gutters",
+      "permanent": true
+    },
+    {
+      "source": "/snow-guard-installation.html",
+      "destination": "/heat-tape-installation-for-gutters",
+      "permanent": true
+    },
+    {
+      "source": "/soffit-installation",
+      "destination": "/fascia-board-repair",
+      "permanent": true
+    },
+    {
+      "source": "/soffit-installation.html",
+      "destination": "/fascia-board-repair",
+      "permanent": true
+    },
+    {
+      "source": "/soffit-repair",
+      "destination": "/fascia-board-repair",
+      "permanent": true
+    },
+    {
+      "source": "/soffit-repair.html",
+      "destination": "/fascia-board-repair",
+      "permanent": true
+    },
+    {
+      "source": "/steel-gutter-installation",
+      "destination": "/commercial-gutters",
+      "permanent": true
+    },
+    {
+      "source": "/steel-gutter-installation.html",
+      "destination": "/commercial-gutters",
+      "permanent": true
+    },
+    {
+      "source": "/vinyl-gutter-installation",
+      "destination": "/seamless-gutter-installation",
+      "permanent": true
+    },
+    {
+      "source": "/vinyl-gutter-installation.html",
+      "destination": "/seamless-gutter-installation",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-gutters.html",
+      "destination": "/commercial-gutters",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/copper-gutter-installation.html",
+      "destination": "/copper-gutter-installation",
+      "permanent": true
+    },
+    {
+      "source": "/downspout-repair.html",
+      "destination": "/downspout-repair",
+      "permanent": true
+    },
+    {
+      "source": "/fascia-board-repair.html",
+      "destination": "/fascia-board-repair",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-cleaning.html",
+      "destination": "/gutter-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-guard-installation.html",
+      "destination": "/gutter-guard-installation",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-albany-park.html",
+      "destination": "/gutter-installation-albany-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-archer-heights.html",
+      "destination": "/gutter-installation-archer-heights",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-armour-square.html",
+      "destination": "/gutter-installation-armour-square",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-ashburn.html",
+      "destination": "/gutter-installation-ashburn",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-auburn-gresham.html",
+      "destination": "/gutter-installation-auburn-gresham",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-austin.html",
+      "destination": "/gutter-installation-austin",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-avalon-park.html",
+      "destination": "/gutter-installation-avalon-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-avondale.html",
+      "destination": "/gutter-installation-avondale",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-belmont-cragin.html",
+      "destination": "/gutter-installation-belmont-cragin",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-beverly.html",
+      "destination": "/gutter-installation-beverly",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-bridgeport.html",
+      "destination": "/gutter-installation-bridgeport",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-brighton-park.html",
+      "destination": "/gutter-installation-brighton-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-burnside.html",
+      "destination": "/gutter-installation-burnside",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-calumet-heights.html",
+      "destination": "/gutter-installation-calumet-heights",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-chatham.html",
+      "destination": "/gutter-installation-chatham",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-chicago-lawn.html",
+      "destination": "/gutter-installation-chicago-lawn",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-clearing.html",
+      "destination": "/gutter-installation-clearing",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-douglas.html",
+      "destination": "/gutter-installation-douglas",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-dunning.html",
+      "destination": "/gutter-installation-dunning",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-east-garfield-park.html",
+      "destination": "/gutter-installation-east-garfield-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-east-side.html",
+      "destination": "/gutter-installation-east-side",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-edgewater.html",
+      "destination": "/gutter-installation-edgewater",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-edison-park.html",
+      "destination": "/gutter-installation-edison-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-englewood.html",
+      "destination": "/gutter-installation-englewood",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-forest-glen.html",
+      "destination": "/gutter-installation-forest-glen",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-gage-park.html",
+      "destination": "/gutter-installation-gage-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-garfield-ridge.html",
+      "destination": "/gutter-installation-garfield-ridge",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-grand-boulevard.html",
+      "destination": "/gutter-installation-grand-boulevard",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-greater-grand-crossing.html",
+      "destination": "/gutter-installation-greater-grand-crossing",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-hegewisch.html",
+      "destination": "/gutter-installation-hegewisch",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-hermosa.html",
+      "destination": "/gutter-installation-hermosa",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-humboldt-park.html",
+      "destination": "/gutter-installation-humboldt-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-hyde-park.html",
+      "destination": "/gutter-installation-hyde-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-irving-park.html",
+      "destination": "/gutter-installation-irving-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-jefferson-park.html",
+      "destination": "/gutter-installation-jefferson-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-kenwood.html",
+      "destination": "/gutter-installation-kenwood",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-lake-view.html",
+      "destination": "/gutter-installation-lake-view",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-lincoln-park.html",
+      "destination": "/gutter-installation-lincoln-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-lincoln-square.html",
+      "destination": "/gutter-installation-lincoln-square",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-logan-square.html",
+      "destination": "/gutter-installation-logan-square",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-lower-west-side.html",
+      "destination": "/gutter-installation-lower-west-side",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-mckinley-park.html",
+      "destination": "/gutter-installation-mckinley-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-montclare.html",
+      "destination": "/gutter-installation-montclare",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-morgan-park.html",
+      "destination": "/gutter-installation-morgan-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-mount-greenwood.html",
+      "destination": "/gutter-installation-mount-greenwood",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-near-south-side.html",
+      "destination": "/gutter-installation-near-south-side",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-near-west-side.html",
+      "destination": "/gutter-installation-near-west-side",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-new-city.html",
+      "destination": "/gutter-installation-new-city",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-north-center.html",
+      "destination": "/gutter-installation-north-center",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-north-lawndale.html",
+      "destination": "/gutter-installation-north-lawndale",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-north-park.html",
+      "destination": "/gutter-installation-north-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-norwood-park.html",
+      "destination": "/gutter-installation-norwood-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-o-hare.html",
+      "destination": "/gutter-installation-o-hare",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-oakland.html",
+      "destination": "/gutter-installation-oakland",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-portage-park.html",
+      "destination": "/gutter-installation-portage-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-pullman.html",
+      "destination": "/gutter-installation-pullman",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-rogers-park.html",
+      "destination": "/gutter-installation-rogers-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-roseland.html",
+      "destination": "/gutter-installation-roseland",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-south-chicago.html",
+      "destination": "/gutter-installation-south-chicago",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-south-deering.html",
+      "destination": "/gutter-installation-south-deering",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-south-lawndale.html",
+      "destination": "/gutter-installation-south-lawndale",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-south-shore.html",
+      "destination": "/gutter-installation-south-shore",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-uptown.html",
+      "destination": "/gutter-installation-uptown",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-washington-heights.html",
+      "destination": "/gutter-installation-washington-heights",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-washington-park.html",
+      "destination": "/gutter-installation-washington-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-west-elsdon.html",
+      "destination": "/gutter-installation-west-elsdon",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-west-englewood.html",
+      "destination": "/gutter-installation-west-englewood",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-west-garfield-park.html",
+      "destination": "/gutter-installation-west-garfield-park",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-west-lawn.html",
+      "destination": "/gutter-installation-west-lawn",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-west-pullman.html",
+      "destination": "/gutter-installation-west-pullman",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-west-ridge.html",
+      "destination": "/gutter-installation-west-ridge",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-west-town.html",
+      "destination": "/gutter-installation-west-town",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-installation-woodlawn.html",
+      "destination": "/gutter-installation-woodlawn",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-repair.html",
+      "destination": "/gutter-repair",
+      "permanent": true
+    },
+    {
+      "source": "/heat-tape-installation-for-gutters.html",
+      "destination": "/heat-tape-installation-for-gutters",
+      "permanent": true
+    },
+    {
+      "source": "/locations.html",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy.html",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/seamless-gutter-installation.html",
+      "destination": "/seamless-gutter-installation",
+      "permanent": true
+    },
+    {
+      "source": "/services.html",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap.html",
+      "destination": "/sitemap",
+      "permanent": true
+    },
+    {
+      "source": "/terms-of-service.html",
+      "destination": "/terms-of-service",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-gutter-guards-for-chicago-homes-with-trees.html",
+      "destination": "/blog/best-gutter-guards-for-chicago-homes-with-trees",
+      "permanent": true
+    },
+    {
+      "source": "/blog/gutter-installation-cost-in-chicago-what-to-expect.html",
+      "destination": "/blog/gutter-installation-cost-in-chicago-what-to-expect",
+      "permanent": true
+    },
+    {
+      "source": "/blog/gutter-repair-or-replacement-which-is-more-cost-effective.html",
+      "destination": "/blog/gutter-repair-or-replacement-which-is-more-cost-effective",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-clean-your-gutters-safely.html",
+      "destination": "/blog/how-to-clean-your-gutters-safely",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-fix-a-sagging-gutter.html",
+      "destination": "/blog/how-to-fix-a-sagging-gutter",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-install-gutter-guards-yourself.html",
+      "destination": "/blog/how-to-install-gutter-guards-yourself",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-prepare-your-gutters-for-chicago-winter.html",
+      "destination": "/blog/how-to-prepare-your-gutters-for-chicago-winter",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-tell-if-your-fascia-board-is-rotting.html",
+      "destination": "/blog/how-to-tell-if-your-fascia-board-is-rotting",
+      "permanent": true
+    },
+    {
+      "source": "/blog/index.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seamless-vs-sectional-gutters-which-is-better.html",
+      "destination": "/blog/seamless-vs-sectional-gutters-which-is-better",
+      "permanent": true
+    },
+    {
+      "source": "/blog/signs-your-gutters-need-to-be-replaced.html",
+      "destination": "/blog/signs-your-gutters-need-to-be-replaced",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-every-chicago-homeowner-should-check-before-hiring-a-gutter-pro.html",
+      "destination": "/blog/what-every-chicago-homeowner-should-check-before-hiring-a-gutter-pro",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-to-do-if-your-downspout-is-clogged.html",
+      "destination": "/blog/what-to-do-if-your-downspout-is-clogged",
+      "permanent": true
+    },
+    {
+      "source": "/blog/why-are-my-gutters-overflowing-in-heavy-rain.html",
+      "destination": "/blog/why-are-my-gutters-overflowing-in-heavy-rain",
+      "permanent": true
+    },
+    {
+      "source": "/blog/why-does-water-pool-around-my-foundation-after-it-rains.html",
+      "destination": "/blog/why-does-water-pool-around-my-foundation-after-it-rains",
+      "permanent": true
+    },
+    {
+      "source": "/blog/why-is-my-gutter-leaking-at-the-seams.html",
+      "destination": "/blog/why-is-my-gutter-leaking-at-the-seams",
+      "permanent": true
+    }
+  ]
+}

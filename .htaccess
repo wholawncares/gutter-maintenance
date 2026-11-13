@@ -1,0 +1,88 @@
+# Clean URLs for Apache / LiteSpeed hosts (SiteGround, cPanel, Hostinger,
+# GoDaddy, Namecheap…). Netlify, Vercel and Cloudflare Pages ignore this file
+# and use netlify.toml / vercel.json instead. Safe to leave in place anywhere.
+
+Options -MultiViews
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Canonical host: force HTTPS and apex (non-www) first (v2, 2026-11-12).
+  RewriteCond %{HTTPS} off [OR]
+  RewriteCond %{HTTP_HOST} ^www\. [NC]
+  RewriteRule ^ https://gutter-maintenance.company%{REQUEST_URI} [R=301,L]
+
+  # /<page> -> <page>.html (internal, no redirect)
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}\.html -f
+  RewriteRule ^(.+?)/?$ $1.html [L]
+
+  # Removed URLs -> nearest kept page (v1, 2026-11-12).
+  RewriteRule ^aluminum\-gutter\-installation(\.html)?$ /seamless-gutter-installation [R=301,L]
+  RewriteRule ^custom\-gutter\-fabrication(\.html)?$ /seamless-gutter-installation [R=301,L]
+  RewriteRule ^downspout\-cleaning(\.html)?$ /gutter-cleaning [R=301,L]
+  RewriteRule ^downspout\-installation(\.html)?$ /downspout-repair [R=301,L]
+  RewriteRule ^fascia\-board\-installation(\.html)?$ /fascia-board-repair [R=301,L]
+  RewriteRule ^gutter\-inspection(\.html)?$ /gutter-repair [R=301,L]
+  RewriteRule ^gutter\-installation(\.html)?$ /seamless-gutter-installation [R=301,L]
+  RewriteRule ^gutter\-installation\-andersonville(\.html)?$ /gutter-installation-edgewater [R=301,L]
+  RewriteRule ^gutter\-installation\-bronzeville(\.html)?$ /locations [R=301,L]
+  RewriteRule ^gutter\-installation\-bucktown(\.html)?$ /gutter-installation-logan-square [R=301,L]
+  RewriteRule ^gutter\-installation\-chinatown(\.html)?$ /gutter-installation-armour-square [R=301,L]
+  RewriteRule ^gutter\-installation\-fulton\-market(\.html)?$ /gutter-installation-near-west-side [R=301,L]
+  RewriteRule ^gutter\-installation\-gold\-coast(\.html)?$ /locations [R=301,L]
+  RewriteRule ^gutter\-installation\-goose\-island(\.html)?$ /locations [R=301,L]
+  RewriteRule ^gutter\-installation\-lakeview(\.html)?$ /gutter-installation-lake-view [R=301,L]
+  RewriteRule ^gutter\-installation\-little\-italy(\.html)?$ /gutter-installation-near-west-side [R=301,L]
+  RewriteRule ^gutter\-installation\-near\-north\-side(\.html)?$ /locations [R=301,L]
+  RewriteRule ^gutter\-installation\-old\-town(\.html)?$ /gutter-installation-lincoln-park [R=301,L]
+  RewriteRule ^gutter\-installation\-pilsen(\.html)?$ /gutter-installation-lower-west-side [R=301,L]
+  RewriteRule ^gutter\-installation\-ravenswood(\.html)?$ /gutter-installation-lincoln-square [R=301,L]
+  RewriteRule ^gutter\-installation\-river\-north(\.html)?$ /locations [R=301,L]
+  RewriteRule ^gutter\-installation\-roscoe\-village(\.html)?$ /gutter-installation-north-center [R=301,L]
+  RewriteRule ^gutter\-installation\-south\-loop(\.html)?$ /gutter-installation-near-south-side [R=301,L]
+  RewriteRule ^gutter\-installation\-streeterville(\.html)?$ /locations [R=301,L]
+  RewriteRule ^gutter\-installation\-the\-loop(\.html)?$ /locations [R=301,L]
+  RewriteRule ^gutter\-installation\-ukrainian\-village(\.html)?$ /gutter-installation-west-town [R=301,L]
+  RewriteRule ^gutter\-installation\-west\-loop(\.html)?$ /gutter-installation-near-west-side [R=301,L]
+  RewriteRule ^gutter\-installation\-wicker\-park(\.html)?$ /gutter-installation-west-town [R=301,L]
+  RewriteRule ^gutter\-leaf\-protection(\.html)?$ /gutter-guard-installation [R=301,L]
+  RewriteRule ^gutter\-leak\-repair(\.html)?$ /gutter-repair [R=301,L]
+  RewriteRule ^gutter\-maintenance(\.html)?$ /gutter-cleaning [R=301,L]
+  RewriteRule ^gutter\-pitch\-adjustment(\.html)?$ /gutter-repair [R=301,L]
+  RewriteRule ^gutter\-realignment(\.html)?$ /gutter-repair [R=301,L]
+  RewriteRule ^gutter\-replacement(\.html)?$ /seamless-gutter-installation [R=301,L]
+  RewriteRule ^gutter\-tune\-ups(\.html)?$ /gutter-repair [R=301,L]
+  RewriteRule ^half\-round\-gutter\-installation(\.html)?$ /copper-gutter-installation [R=301,L]
+  RewriteRule ^k\-style\-gutter\-installation(\.html)?$ /seamless-gutter-installation [R=301,L]
+  RewriteRule ^rainwater\-harvesting\-system\-installation(\.html)?$ /downspout-repair [R=301,L]
+  RewriteRule ^snow\-guard\-installation(\.html)?$ /heat-tape-installation-for-gutters [R=301,L]
+  RewriteRule ^soffit\-installation(\.html)?$ /fascia-board-repair [R=301,L]
+  RewriteRule ^soffit\-repair(\.html)?$ /fascia-board-repair [R=301,L]
+  RewriteRule ^steel\-gutter\-installation(\.html)?$ /commercial-gutters [R=301,L]
+  RewriteRule ^vinyl\-gutter\-installation(\.html)?$ /seamless-gutter-installation [R=301,L]
+  # Canonical: a direct .html hit 301s to the clean URL.
+  RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+  RewriteRule ^ / [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+(.+?)/index\.html[\s?] [NC]
+  RewriteRule ^ /%1/ [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+  RewriteRule ^ /%1 [R=301,L]
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml application/xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 6 months"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/jpeg "access plus 6 months"
+  ExpiresByType image/webp "access plus 6 months"
+</IfModule>
